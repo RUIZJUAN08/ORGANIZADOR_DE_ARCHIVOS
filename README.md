@@ -1,5 +1,6 @@
-# desarrollado por: Juan Manuel Ruiz Rivera
 # Organizador de Archivos
+
+Desarrollado por: Juan Manuel Ruiz Rivera
 
 Este repositorio contiene un script en Python para organizar automáticamente los archivos de la carpeta `D:\descargar`.
 
